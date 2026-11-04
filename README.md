@@ -14,18 +14,41 @@ As urban air mobility (UAM) moves toward large-scale operations, airspace organi
 
 ## Environment
 
-- Real map of the São Paulo metropolitan area, with support for testing on smaller regions of the city.
-- Vehicle reference: NASA UAM reference vehicles (6-passenger eVTOLs).
+- Real map of the São Paulo metropolitan area, replacing the earlier procedural city generator. Real urban data yields more reliable results.
+- Support for running tests on smaller regions of the city.
+- Vehicle reference: NASA UAM reference vehicles (6-passenger eVTOLs), see [nasa.gov/reference/uam-refs](https://www.nasa.gov/reference/uam-refs).
 
 ## Goals
 
 - Measure and compare traffic performance across the three scenarios.
 - Understand how airspace structure impacts throughput and congestion at high vehicle density.
 
+## Initial Hypothesis
+
+The street-following scenario is expected to perform best, with fewer conflicts and a lower collision risk. Metrics and final analysis are still to be defined.
+
+## Roadmap
+
+Estimated duration: 6 to 9 weeks.
+
+1. Project setup and parameter definition
+2. Real map integration and street graph (nodes and edges)
+3. eVTOL physics prototyping, including analog inconsistencies such as wind noise and motor oscillation
+4. Route and waypoint logic
+5. Spawn management system
+6. Iterative testing of the air traffic architectures
+
+Planned enhancements: Google Maps Platform API and OpenStreetMap/Overpass API integration.
+
+## Academic Deliverable
+
+Expanded abstract following the SENAI 2026 template (3 to 5 pages, ABNT format).
+
 ## Tech Stack
 
 - Unity
 - C#
+- GitHub
 
 ## Status
 
